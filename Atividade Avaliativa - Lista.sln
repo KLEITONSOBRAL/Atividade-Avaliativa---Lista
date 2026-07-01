@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atividade Avaliativa - Lista", "Atividade Avaliativa - Lista\Atividade Avaliativa - Lista.csproj", "{435BC89E-F928-4B3F-B764-39A570A49A7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{435BC89E-F928-4B3F-B764-39A570A49A7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{435BC89E-F928-4B3F-B764-39A570A49A7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{435BC89E-F928-4B3F-B764-39A570A49A7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{435BC89E-F928-4B3F-B764-39A570A49A7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBA95D24-48DF-48FB-B6B2-5FB04487D01F}
+	EndGlobalSection
+EndGlobal
